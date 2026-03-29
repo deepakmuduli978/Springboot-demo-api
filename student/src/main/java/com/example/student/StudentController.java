@@ -27,6 +27,10 @@ public class StudentController {
         }
         return null;
     }
+    @GetMapping("/student")
+     public List<Student> getAllStudents() {
+    return students;
+}
 
     // POST /student
     @PostMapping("/student")
